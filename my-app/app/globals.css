@@ -1,1 +1,24 @@
 @import "tailwindcss";
+
+/* Tokens de marca (ajusta hex a tu gusto) */
+:root{
+  --brand-green: #62bb46;   /* verde corporativo */
+  --brand-yellow: #f3f315;  /* amarillo flúor */
+  --brand-blue-dark: #0073a0; /* azul oscuro */
+  --brand-blue-light: #57c0e8; /* azul claro */
+  --neutral-light: #f5f5f1; /* fondo claro */
+}
+
+/* Tipografía base */
+html,body{color:var(--text);}
+
+/* Subrayado animado estilo 5-95 para navbar */
+.navlink{
+  position:relative; display:inline-block;
+}
+.navlink::after{
+  content:""; position:absolute; left:0; bottom:-4px; height:2px; width:0;
+  background: currentColor; transition: width .25s ease;
+}
+.navlink:hover::after{ width:100%; }
+
